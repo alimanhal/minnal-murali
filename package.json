@@ -1,0 +1,15 @@
+{
+  "name": "minnal-murali",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cinematic 3D parallax website for Minnal Murali, Kerala's lightning superhero.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "check": "node scripts/check.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alimanhal/minnal-murali.git"
+  }
+}
